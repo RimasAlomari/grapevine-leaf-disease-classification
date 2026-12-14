@@ -1,0 +1,8 @@
+# The notebooks were run on Google Colab (T4 GPU). Only the TensorFlow version
+# was recorded in the notebook outputs; the other packages are left unpinned.
+tensorflow==2.21.0
+numpy
+pandas
+matplotlib
+scikit-learn
+Pillow
