@@ -1,0 +1,16 @@
+{
+  "test_accuracy": 0.9631268382072449,
+  "test_loss": 0.12258044630289078,
+  "test_error_rate": 0.03687316179275513,
+  "test_macro_precision": 0.9644607546037274,
+  "test_macro_recall": 0.9642092964768877,
+  "test_macro_f1": 0.9640728312280846,
+  "test_weighted_f1": 0.9631245309602829,
+  "validation_accuracy": 0.960711658000946,
+  "validation_loss": 0.11570017039775848,
+  "train_accuracy_no_augmentation": 0.973109781742096,
+  "train_loss_no_augmentation": 0.08860671520233154,
+  "best_epoch": 15,
+  "epochs_completed": 15,
+  "training_time_seconds": 249.6
+}

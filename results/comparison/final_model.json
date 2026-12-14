@@ -1,0 +1,20 @@
+{
+  "final_model": "Improvement 2",
+  "val_loss": 0.016026107594370842,
+  "val_accuracy": 0.9925871015567087,
+  "val_macro_f1": 0.9928838880628046,
+  "test_loss": 0.022378327324986458,
+  "test_accuracy": 0.9926253687315634,
+  "test_error_rate": 0.007374631268436627,
+  "test_macro_f1": 0.9930225768781628,
+  "test_esca_recall": 0.9972451790633609,
+  "test_errors": 10.0,
+  "black_rot_esca_errors": 10.0,
+  "test_accuracy_without_flagged": 0.9923488905891354,
+  "test_macro_f1_without_flagged": 0.9926109018623143,
+  "val_accuracy_without_flagged": 0.9931297709923664,
+  "val_macro_f1_without_flagged": 0.9934189899295811,
+  "epochs_completed": 20.0,
+  "best_epoch": 15.0,
+  "training_time_seconds": 501.2
+}

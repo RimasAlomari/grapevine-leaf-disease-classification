@@ -1,0 +1,5 @@
+Experiment,Change,Accuracy,Error,Convergence
+Baseline,"Initial CNN (from scratch, 15 epochs)",96.31%,3.69%,"15 epochs, best at epoch 15 (val loss 0.1157)"
+Improvement 1,Longer Training + Learning Rate Scheduling,98.23%,1.77%,"47 epochs, best at epoch 39 (val loss 0.0417)"
+Improvement 2,Transfer Learning + Fine-tuning (MobileNetV2),99.26%,0.74%,"20 epochs, best at epoch 15 (val loss 0.0160)"
+Final Model,Best approach: Improvement 2,99.26%,0.74%,"20 epochs, best at epoch 15 (val loss 0.0160)"
