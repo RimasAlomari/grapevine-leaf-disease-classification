@@ -1,0 +1,30 @@
+# Dataset (download it from Kaggle instead)
+data/
+*.zip
+grape_data/
+grape_dataset/
+
+# Credentials and environment files
+.env
+.env.*
+kaggle.json
+*.pem
+*.key
+
+# Python and Jupyter
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+venv/
+
+# Training checkpoints and large model files
+checkpoints/
+*.h5
+*.ckpt
+*.tmp
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
